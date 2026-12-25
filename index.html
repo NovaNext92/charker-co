@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Charker &amp; Co. | Automotive Detailing</title>
-  <meta name="description" content="Charker & Co. Automotive Detailing. Charlie and Parker bring showroom-level care to every vehicle, from the daily driver to the six-figure supercar. Request a free quote.">
+  <meta name="description" content="Hand washes, interior details, paint correction and ceramic coatings by Charlie and Parker. Text a photo of your car for a price.">
   <meta name="theme-color" content="#111820">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Charker & Co. | Automotive Detailing">
-  <meta property="og:description" content="Showroom-level detailing for every vehicle, from daily drivers to supercars. Request a free quote.">
+  <meta property="og:description" content="Hand washes, interior details, paint correction and ceramic coatings by Charlie and Parker.">
   <meta property="og:image" content="img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -53,20 +53,15 @@
               <stop offset="1" stop-color="#a08a6b"/>
             </linearGradient>
           </defs>
-          <!-- side handle -->
           <rect x="14" y="-104" width="26" height="78" rx="13" fill="#263140" stroke="#3a4757" stroke-width="2"/>
-          <!-- rear D handle -->
           <rect x="296" y="-40" width="118" height="80" rx="40" fill="none" stroke="#263140" stroke-width="16"/>
-          <!-- motor body -->
           <rect x="66" y="-34" width="244" height="68" rx="30" fill="url(#bodyGrad)" stroke="#3a4757" stroke-width="2"/>
           <g stroke="#0e141b" stroke-width="5" stroke-linecap="round">
             <line x1="236" y1="-16" x2="286" y2="-16"/><line x1="236" y1="0" x2="286" y2="0"/><line x1="236" y1="16" x2="286" y2="16"/>
           </g>
           <rect x="84" y="-34" width="12" height="68" fill="url(#champGrad)"/>
           <text x="112" y="6" font-family="Jost, sans-serif" font-size="17" letter-spacing="3" fill="#E9E5DF" opacity=".9">CHARKER &amp; CO.</text>
-          <!-- trigger -->
           <rect x="300" y="26" width="34" height="12" rx="6" fill="url(#champGrad)"/>
-          <!-- gear head -->
           <rect x="-46" y="-42" width="128" height="84" rx="34" fill="url(#bodyGrad)" stroke="#3a4757" stroke-width="2"/>
           <circle cx="0" cy="0" r="13" fill="#0e141b" stroke="url(#champGrad)" stroke-width="3"/>
           <path d="M-30 -30 Q 10 -44 60 -30" stroke="#ffffff" stroke-opacity=".12" stroke-width="4" fill="none" stroke-linecap="round"/>
@@ -85,10 +80,9 @@
       </a>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#process">How it works</a>
         <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
-        <a href="#quote" class="btn btn-gold btn-sm">Free quote</a>
+        <a href="#faq">Questions</a>
+        <a href="#quote" class="btn btn-gold btn-sm">Get a price</a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span>
@@ -97,193 +91,129 @@
   </header>
 
   <main>
-    <!-- ===== Hero ===== -->
-    <section class="hero">
-      <div class="hero-paint" aria-hidden="true"></div>
-      <div class="hero-streak" aria-hidden="true"></div>
-      <img class="hero-mark" src="img/mark.png" alt="" aria-hidden="true">
-      <div class="wrap hero-inner">
-        <p class="eyebrow hero-in" style="--d:0">Automotive detailing</p>
-        <h1 class="hero-title">
-          <span class="hero-in" style="--d:1">Showroom shine.</span>
-          <span class="hero-in accent" style="--d:2">Every drive.</span>
-        </h1>
-        <p class="hero-sub hero-in" style="--d:3">
-          From the daily commuter to the weekend supercar, Charlie and Parker treat every vehicle
-          like it's the nicest one on the lot. Careful hands, proven products, and a finish you'll notice every time you grab the keys.
-        </p>
-        <div class="hero-cta hero-in" style="--d:4">
-          <a href="#quote" class="btn btn-gold">Get a free quote</a>
-          <a href="#services" class="btn btn-ghost">View services</a>
-          <a href="#" class="btn btn-ghost" data-phone-link hidden>Call or text</a>
-        </div>
-        <ul class="hero-trust hero-in" style="--d:5">
-          <li>Free, no-pressure quotes</li>
-          <li>Every vehicle, the same care</li>
-          <li>Finished by hand, inspected by eye</li>
-        </ul>
+    <!-- ===== Hero: showroom lights reflecting off a fresh clear coat ===== -->
+    <section class="hero" id="hero">
+      <div class="paint" aria-hidden="true">
+        <div class="softbox softbox-a"></div>
+        <div class="softbox softbox-b"></div>
+        <div class="softbox softbox-c"></div>
+        <div class="crease"></div>
       </div>
-      <a href="#services" class="hero-scroll" aria-label="Scroll to services"><span></span></a>
+      <div class="wrap hero-inner">
+        <p class="label hero-in" style="--d:0">Auto detailing by Charlie &amp; Parker</p>
+        <h1 class="hero-in" style="--d:1">Bring it back<br>to new.</h1>
+        <p class="hero-sub hero-in" style="--d:2">
+          Hand washes, deep interior cleans, paint correction and ceramic coatings.
+          Send us a photo of your car and we'll send you a price.
+        </p>
+        <div class="hero-cta hero-in" style="--d:3">
+          <a href="#quote" class="btn btn-gold">Get a price</a>
+          <a href="#" class="btn btn-ghost" data-sms-link hidden>Text a photo</a>
+        </div>
+      </div>
     </section>
+
+    <!-- ===== Ticker ===== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Hand wash</span><span>Clay &amp; sealant</span><span>Interior shampoo</span><span>Leather care</span><span>Paint correction</span><span>Ceramic coating</span><span>Maintenance washes</span>
+        <span>Hand wash</span><span>Clay &amp; sealant</span><span>Interior shampoo</span><span>Leather care</span><span>Paint correction</span><span>Ceramic coating</span><span>Maintenance washes</span>
+      </div>
+    </div>
 
     <!-- ===== Services ===== -->
     <section class="section" id="services">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">Services</p>
-          <h2>Detailing, done <em>properly</em>.</h2>
-          <p class="lead">Every package is quoted to your vehicle's size and condition, so you only pay for what it actually needs.</p>
+        <div class="head-row reveal">
+          <h2>What we do</h2>
+          <p>Every job is priced by the vehicle's size and condition. Send a photo and we'll tell you exactly what it needs.</p>
         </div>
 
-        <div class="cards">
-          <article class="card reveal">
-            <div class="card-num">01</div>
-            <h3>Exterior Detail</h3>
-            <p>Hand wash, wheel and tire clean, iron and tar decontamination, clay bar, and a protective sealant that leaves the paint slick and glossy.</p>
-            <ul><li>Two-bucket hand wash</li><li>Wheels, tires &amp; wells</li><li>Clay &amp; sealant</li></ul>
-          </article>
-          <article class="card reveal">
-            <div class="card-num">02</div>
-            <h3>Interior Detail</h3>
-            <p>A deep clean of every surface you touch: vacuum, steam, shampoo, leather care, and streak-free glass. It feels new when you sit down.</p>
-            <ul><li>Seats, carpets &amp; mats</li><li>Leather clean &amp; condition</li><li>Dash, vents &amp; door jambs</li></ul>
-          </article>
-          <article class="card card-feature reveal">
-            <div class="card-num">03</div>
-            <span class="card-tag">The full treatment</span>
-            <h3>Complete Detail</h3>
-            <p>Our interior and exterior details together in one visit. It's the best way to reset a vehicle, prep it for sale, or just enjoy it again.</p>
-            <ul><li>Everything inside &amp; out</li><li>Engine bay wipe-down</li><li>Final walkthrough with you</li></ul>
-          </article>
-          <article class="card reveal">
-            <div class="card-num">04</div>
-            <h3>Paint Correction</h3>
-            <p>Machine polishing that removes swirls, light scratches, and haze, bringing back real depth and clarity in the clear coat.</p>
-            <ul><li>Paint depth inspection</li><li>One- or multi-stage polish</li><li>Swirl &amp; haze removal</li></ul>
-          </article>
-          <article class="card reveal">
-            <div class="card-num">05</div>
-            <h3>Ceramic Coating</h3>
-            <p>A hard, hydrophobic layer that protects your paint for the long haul. Water beads off, dirt lets go, and washes get easier.</p>
-            <ul><li>Correction before coating</li><li>Paint, wheels &amp; glass</li><li>Long-term gloss</li></ul>
-          </article>
-          <article class="card reveal">
-            <div class="card-num">06</div>
-            <h3>Maintenance Plans</h3>
-            <p>Keep that just-detailed look on a regular schedule. We'll set up a plan around how you drive and how often you want it done.</p>
-            <ul><li>Weekly, biweekly or monthly</li><li>Priority scheduling</li><li>Coating-safe care</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Statement band ===== -->
-    <section class="statement">
-      <div class="wrap reveal">
-        <p class="statement-text">
-          Equally at home with a <em>daily driver</em> or a <em>six-figure supercar</em>.
-          Great care shouldn't be reserved for expensive cars.
-        </p>
-        <div class="statement-rule"></div>
-      </div>
-    </section>
-
-    <!-- ===== Process ===== -->
-    <section class="section" id="process">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">How it works</p>
-          <h2>Simple from the first <em>message</em>.</h2>
-        </div>
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step-num">1</span>
-            <h3>Request a quote</h3>
-            <p>Tell us about your vehicle and what you'd like done. It takes about a minute.</p>
+        <ul class="menu">
+          <li class="reveal">
+            <span class="menu-code">EX</span>
+            <h3>Exterior detail</h3>
+            <p>Hand wash, wheels and tires, clay bar, then a sealant so water beads off for months.</p>
           </li>
-          <li class="step reveal">
-            <span class="step-num">2</span>
-            <h3>Get a clear price</h3>
-            <p>We confirm the details and send an upfront price, with no surprises later.</p>
+          <li class="reveal">
+            <span class="menu-code">IN</span>
+            <h3>Interior detail</h3>
+            <p>Vacuum, steam and shampoo, leather cleaned and conditioned, glass with no streaks.</p>
           </li>
-          <li class="step reveal">
-            <span class="step-num">3</span>
-            <h3>We detail</h3>
-            <p>Charlie and Parker get to work, taking the time to do every step right.</p>
+          <li class="reveal">
+            <span class="menu-code">FD</span>
+            <h3>Full detail</h3>
+            <p>Inside and out in one visit. Good before you sell, or after a long winter.</p>
           </li>
-          <li class="step reveal">
-            <span class="step-num">4</span>
-            <h3>Final walkthrough</h3>
-            <p>We walk the vehicle with you before we call it finished.</p>
+          <li class="reveal">
+            <span class="menu-code">PC</span>
+            <h3>Paint correction</h3>
+            <p>Machine polishing that takes out swirls, haze and light scratches. Some deep scratches can only be improved.</p>
           </li>
-        </ol>
+          <li class="reveal">
+            <span class="menu-code">CC</span>
+            <h3>Ceramic coating</h3>
+            <p>Years of protection instead of months. We correct the paint first so the coating locks in a clean finish.</p>
+          </li>
+          <li class="reveal">
+            <span class="menu-code">MW</span>
+            <h3>Maintenance washes</h3>
+            <p>Weekly, every two weeks or monthly, so it stays the way we left it.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- ===== About ===== -->
-    <section class="section about" id="about">
-      <div class="wrap about-grid">
-        <div class="about-copy reveal">
-          <p class="eyebrow">About us</p>
-          <h2>Charlie <em>&amp;</em> Parker.</h2>
-          <p>
-            Charker &amp; Co. started with two people who can't walk past a dusty dashboard. We built the business
-            around one idea: every car deserves to be treated like it's the nicest one on the lot.
-          </p>
-          <p>
-            That means no rushed jobs, no shortcuts, and products picked for how they perform, not how they're marketed.
-            Whether it's a family SUV after a road trip or a weekend car that's never seen rain, it gets the same attention.
-          </p>
-          <a href="#quote" class="btn btn-gold">Work with us</a>
+    <section class="about" id="about">
+      <div class="wrap about-inner reveal">
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="sealPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+            <circle cx="100" cy="100" r="96" fill="none" stroke="#BCA78A" stroke-opacity=".5"/>
+            <circle cx="100" cy="100" r="64" fill="none" stroke="#BCA78A" stroke-opacity=".35"/>
+            <text font-family="Jost, sans-serif" font-size="12.5" letter-spacing="4.6" fill="#BCA78A">
+              <textPath href="#sealPath">CHARKER &amp; CO. · AUTOMOTIVE DETAILING ·</textPath>
+            </text>
+          </svg>
+          <img src="img/mark.png" alt="">
         </div>
-        <div class="about-cards reveal">
-          <div class="person">
-            <div class="person-mono">C</div>
-            <div>
-              <h3>Charlie</h3>
-              <p>Co-founder · Detailer</p>
-            </div>
-          </div>
-          <div class="person-amp">&amp;</div>
-          <div class="person">
-            <div class="person-mono">P</div>
-            <div>
-              <h3>Parker</h3>
-              <p>Co-founder · Detailer</p>
-            </div>
-          </div>
+        <div>
+          <p class="quote-line">Every car gets the same care, whether it's a daily driver or a six-figure supercar.</p>
+          <p class="label">Charlie &amp; Parker · Owners</p>
         </div>
       </div>
     </section>
 
+    <!-- ===== Process ===== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="head-row reveal">
+          <h2>How it goes</h2>
+          <p>The same four steps whether it's a quick wash or a full correction and coating.</p>
+        </div>
+        <ol class="steps reveal">
+          <li><span class="label">Photo</span><h3>Send us a picture</h3><p>Show us the car and tell us what's bugging you about it.</p></li>
+          <li><span class="label">Price</span><h3>Get a set price</h3><p>You know the cost before we start. It won't change on the day.</p></li>
+          <li><span class="label">Detail</span><h3>We get to work</h3><p>No rushing. Each step gets the time it needs.</p></li>
+          <li><span class="label">Walkthrough</span><h3>Look it over with us</h3><p>We go over the car together before we call it done.</p></li>
+        </ol>
+      </div>
+    </section>
+
     <!-- ===== FAQ ===== -->
-    <section class="section" id="faq">
-      <div class="wrap narrow">
-        <div class="section-head reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2>Good <em>questions</em>.</h2>
+    <section class="section faq-section" id="faq">
+      <div class="wrap">
+        <div class="head-row reveal">
+          <h2>Questions</h2>
         </div>
         <div class="faq reveal">
-          <details>
-            <summary>Are quotes really free?</summary>
-            <p>Yes. Tell us about your vehicle and we'll send a price before any work is booked. There's no obligation.</p>
-          </details>
-          <details>
-            <summary>How long does a detail take?</summary>
-            <p>It depends on the vehicle and the service. A maintenance wash is fairly quick, while a complete detail, paint correction, or ceramic coating can take most of a day or longer. We'll give you a time estimate with your quote.</p>
-          </details>
-          <details>
-            <summary>What's the difference between wax, sealant, and ceramic coating?</summary>
-            <p>All three protect your paint. They differ in how long they last. Wax gives a warm glow but wears off fastest. A sealant lasts longer. A ceramic coating bonds to the clear coat and offers the most durable protection and easiest upkeep.</p>
-          </details>
-          <details>
-            <summary>Will paint correction remove every scratch?</summary>
-            <p>Correction removes swirls, haze, and light scratches. Deeper scratches that go through the clear coat can often be improved but not fully removed. We'll inspect the paint and tell you honestly what to expect.</p>
-          </details>
-          <details>
-            <summary>Do you only work on high-end cars?</summary>
-            <p>Not at all. We give a ten-year-old commuter the same care we'd give a supercar. Every vehicle deserves a great finish.</p>
-          </details>
+          <div><h3>Is the quote free?</h3><p>Yes. Send a photo or a description and we'll give you a price. You're not committing to anything.</p></div>
+          <div><h3>How long does it take?</h3><p>A wash is quick. A full detail, correction or coating can take most of a day. We'll tell you when we quote.</p></div>
+          <div><h3>Wax, sealant or ceramic?</h3><p>All three protect the paint. Wax lasts weeks, a sealant lasts months, and a ceramic coating lasts years.</p></div>
+          <div><h3>Will it get every scratch out?</h3><p>Swirls and light scratches, yes. If a scratch is through the clear coat we'll tell you up front what to expect.</p></div>
+          <div><h3>Pet hair? Kid messes?</h3><p>We see it all the time. Mention it in your request so we can plan the time.</p></div>
+          <div><h3>Do you only do nice cars?</h3><p>No. A ten-year-old commuter gets the same work as anything else we detail.</p></div>
         </div>
       </div>
     </section>
@@ -291,14 +221,13 @@
     <!-- ===== Quote ===== -->
     <section class="section quote" id="quote">
       <div class="wrap quote-grid">
-        <div class="quote-copy reveal">
-          <p class="eyebrow">Free quote</p>
-          <h2>Let's make it <em>shine</em>.</h2>
-          <p class="lead">Send us a few details and we'll get back to you with a clear, upfront price.</p>
+        <div class="reveal">
+          <h2>Get a price</h2>
+          <p class="quote-sub">Tell us about the car. We'll get back to you with a price, usually the same day.</p>
+          <a href="#" class="big-phone" data-phone-link data-phone-text hidden></a>
           <ul class="contact-list">
-            <li data-phone-row hidden><span>Call / text</span><a href="#" data-phone-link data-phone-text></a></li>
-            <li data-email-row hidden><span>Email</span><a href="#" data-email-link data-email-text></a></li>
-            <li data-area-row hidden><span>Service area</span><b data-area-text></b></li>
+            <li data-email-row hidden><span class="label">Email</span><a href="#" data-email-link data-email-text></a></li>
+            <li data-area-row hidden><span class="label">Service area</span><b data-area-text></b></li>
           </ul>
         </div>
 
@@ -307,24 +236,20 @@
             <label>Name<input name="name" autocomplete="name" required></label>
             <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
           </div>
-          <label>Email<input name="email" type="email" autocomplete="email"></label>
-          <label>Vehicle (year, make, model)<input name="vehicle" placeholder="e.g. 2021 Toyota Tacoma" required></label>
-          <div class="field-row">
-            <label>Service
-              <select name="service">
-                <option>Complete Detail</option>
-                <option>Exterior Detail</option>
-                <option>Interior Detail</option>
-                <option>Paint Correction</option>
-                <option>Ceramic Coating</option>
-                <option>Maintenance Plan</option>
-                <option>Not sure yet</option>
-              </select>
-            </label>
-            <label>Preferred date<input name="date" type="date"></label>
-          </div>
-          <label>Anything we should know?<textarea name="notes" rows="4" placeholder="Pet hair, stains, swirl marks, special requests..."></textarea></label>
-          <button class="btn btn-gold btn-block" type="submit">Request my quote</button>
+          <label>Vehicle<input name="vehicle" placeholder="2021 Toyota Tacoma" required></label>
+          <label>What do you need?
+            <select name="service">
+              <option>Full detail</option>
+              <option>Exterior detail</option>
+              <option>Interior detail</option>
+              <option>Paint correction</option>
+              <option>Ceramic coating</option>
+              <option>Maintenance washes</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Anything else?<textarea name="notes" rows="3" placeholder="Pet hair, stains, swirl marks, when you'd like it done"></textarea></label>
+          <button class="btn btn-gold btn-block" type="submit">Send request</button>
           <p class="form-note" id="form-note" role="status"></p>
         </form>
       </div>
@@ -332,16 +257,27 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <img src="img/logo-sm.png" alt="Charker & Co. Automotive Detailing" width="565" height="200" class="footer-logo">
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="#services">Services</a>
-        <a href="#process">How it works</a>
-        <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
-        <a href="#quote">Free quote</a>
-      </nav>
-      <p class="footer-fine">© <span id="year">2026</span> Charker &amp; Co. Automotive Detailing · <button type="button" class="link-btn" id="replay-intro">Replay intro</button></p>
+    <div class="wrap footer-grid">
+      <div>
+        <img src="img/logo-sm.png" alt="Charker & Co. Automotive Detailing" width="565" height="200" class="footer-logo">
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#services">Exterior &amp; interior</a>
+        <a href="#services">Full detail</a>
+        <a href="#services">Paint correction</a>
+        <a href="#services">Ceramic coating</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#" data-phone-link data-phone-text hidden></a>
+        <a href="#" data-email-link data-email-text hidden></a>
+        <a href="#quote">Request a price</a>
+      </div>
+    </div>
+    <div class="wrap footer-fine">
+      <span>© <span id="year">2026</span> Charker &amp; Co. Automotive Detailing</span>
+      <button type="button" class="link-btn" id="replay-intro">Replay intro</button>
     </div>
   </footer>
 

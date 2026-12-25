@@ -7,10 +7,10 @@
     var tel = 'tel:' + cfg.phone.replace(/[^\d+]/g, '');
     $$('[data-phone-link]').forEach(function (a) { a.href = tel; a.hidden = false; });
     $$('[data-phone-text]').forEach(function (el) { el.textContent = cfg.phone; });
-    $$('[data-phone-row]').forEach(function (el) { el.hidden = false; });
+    $$('[data-sms-link]').forEach(function (a) { a.href = tel.replace('tel:', 'sms:'); a.hidden = false; });
   }
   if (cfg.email) {
-    $$('[data-email-link]').forEach(function (a) { a.href = 'mailto:' + cfg.email; });
+    $$('[data-email-link]').forEach(function (a) { a.href = 'mailto:' + cfg.email; a.hidden = false; });
     $$('[data-email-text]').forEach(function (el) { el.textContent = cfg.email; });
     $$('[data-email-row]').forEach(function (el) { el.hidden = false; });
   }
@@ -38,6 +38,26 @@
   }
   toggle.addEventListener('click', function () { setMenu(!document.body.classList.contains('nav-open')); });
   $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  // ---- Hero: showroom reflections follow the pointer, or drift on touch screens ----
+  var hero = document.getElementById('hero');
+  var target = { x: 0, y: 0 }, cur = { x: 0, y: 0 };
+  var finePointer = window.matchMedia('(pointer: fine)').matches;
+  if (finePointer) {
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      target.x = (e.clientX - r.left) / r.width * 2 - 1;
+      target.y = (e.clientY - r.top) / r.height * 2 - 1;
+    });
+  }
+  (function tick(now) {
+    if (!finePointer) { target.x = Math.sin(now / 3200) * 0.8; target.y = Math.cos(now / 4100) * 0.5; }
+    cur.x += (target.x - cur.x) * 0.06;
+    cur.y += (target.y - cur.y) * 0.06;
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    requestAnimationFrame(tick);
+  })(0);
 
   // ---- Scroll reveal ----
   var items = $$('.reveal');
@@ -70,10 +90,8 @@
     var body = [
       'Name: ' + d.name.value,
       'Phone: ' + d.phone.value,
-      'Email: ' + d.email.value,
       'Vehicle: ' + d.vehicle.value,
       'Service: ' + d.service.value,
-      'Preferred date: ' + (d.date.value || 'Flexible'),
       '',
       d.notes.value
     ].join('\n');
