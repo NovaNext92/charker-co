@@ -3,7 +3,7 @@
 (function () {
   var VERSIONS = [
     { id: '1', name: 'Version 1: Showroom', path: '' },
-    { id: '2', name: 'Version 2: Bold', path: 'v2/' }
+    { id: '2', name: 'Version 2: AutoCorrect', path: 'v2/' }
   ];
 
   var me = document.currentScript;

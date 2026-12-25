@@ -58,9 +58,9 @@ p { margin: 0 0 1.1em; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--champ); outline-offset: 3px; }
 
 /* ================= Header ================= */
-.header { padding: 22px 0; position: relative; z-index: 20; }
+.header { padding: 14px 0; position: relative; z-index: 20; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.logo img { height: 62px; width: auto; }
+.logo img { height: 88px; width: auto; }
 .nav { display: flex; align-items: center; }
 .nav a { text-decoration: none; font-size: .9rem; font-weight: 700; text-transform: uppercase; padding: 6px 0; transition: color .2s; }
 .nav a + a::before { content: "/"; color: var(--champ); margin: 0 18px; font-weight: 500; }
@@ -84,7 +84,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--champ); outline
   .nav a:last-child { border: 0; }
   .nav a + a::before { content: none; }
   .menu-open .nav { opacity: 1; visibility: visible; transform: none; }
-  .logo img { height: 50px; }
+  .logo img { height: 66px; }
 }
 
 /* ================= Hero ================= */
@@ -140,7 +140,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--champ); outline
 .about .eyebrow { color: var(--pearl); }
 .about-copy h2 { margin-bottom: 26px; }
 .owner-note { border-left: 3px solid var(--champ); padding: 4px 0 4px 22px; margin-bottom: 32px; }
-.owner-mark { width: 58px; margin-bottom: 14px; }
+.owner-mark { width: 92px; margin-bottom: 16px; }
 .owner-note p { font-size: .92rem; color: rgba(233,229,223,.82); }
 .owner-sign { font-size: .78rem !important; text-transform: uppercase; letter-spacing: .06em; margin: 0; }
 .owner-sign b { color: var(--champ); }
@@ -249,7 +249,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--champ); outline
 .footer-edge span { position: absolute; top: 14px; height: 12px; width: 18%; background: var(--champ); clip-path: polygon(0 0, 100% 0, 88% 100%, 12% 100%); }
 .footer-edge span:nth-child(1) { left: 8%; } .footer-edge span:nth-child(2) { left: 44%; } .footer-edge span:nth-child(3) { left: 76%; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1.2fr; gap: 50px; padding-bottom: 60px; }
-.footer-logo { height: 66px; width: auto; margin-bottom: 20px; }
+.footer-logo { height: 130px; width: auto; margin-bottom: 20px; }
 .footer p { font-size: .86rem; color: rgba(233,229,223,.75); }
 .footer h4 { font-size: .82rem; font-weight: 700; margin: 0 0 14px; color: var(--pearl); }
 .footer h4 ~ h4 { margin-top: 26px; }
