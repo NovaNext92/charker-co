@@ -133,18 +133,6 @@
     lctx.fill();
   }
 
-  // Soft gloss left behind the pad: a fresh-polish sheen, never marks
-  function shine(x, y) {
-    var g = fctx.createRadialGradient(x, y, 0, x, y, R * 1.5);
-    g.addColorStop(0, 'rgba(233,229,223,0.05)');
-    g.addColorStop(0.5, 'rgba(188,167,138,0.02)');
-    g.addColorStop(1, 'rgba(188,167,138,0)');
-    fctx.fillStyle = g;
-    fctx.beginPath();
-    fctx.arc(x, y, R * 1.5, 0, Math.PI * 2);
-    fctx.fill();
-  }
-
   function glint(x, y, s) {
     fctx.fillStyle = 'rgba(233,229,223,.9)';
     fctx.beginPath();
@@ -155,13 +143,6 @@
     fctx.quadraticCurveTo(x, y, x + s * .7, y); fctx.quadraticCurveTo(x, y, x, y + s * .2);
     fctx.quadraticCurveTo(x, y, x - s * .7, y);
     fctx.fill();
-  }
-
-  function fadeFx(amount) {
-    fctx.globalCompositeOperation = 'destination-out';
-    fctx.fillStyle = 'rgba(0,0,0,' + amount + ')';
-    fctx.fillRect(0, 0, W, H);
-    fctx.globalCompositeOperation = 'source-over';
   }
 
   function start() {
@@ -175,7 +156,7 @@
     var exitTo = [last[0] < W / 2 ? -R * 4 : W + R * 4, H + R * 4];
 
     var t0 = performance.now();
-    var prev = null, prevX = enterFrom[0], tilt = -32, trail = [];
+    var prev = null, prevX = enterFrom[0], tilt = -32, trail = [], sparkles = [];
     var logoFaded = false, gleamed = false;
 
     function frame(now) {
@@ -199,7 +180,16 @@
       buf.style.setProperty('--tilt', tilt.toFixed(2) + 'deg');
       buf.style.transform = 'translate(' + (p[0] - R) + 'px,' + (p[1] - R) + 'px)';
 
-      fadeFx(buffing ? 0.1 : 0.12);
+      // Sparkles are redrawn from scratch each frame so nothing builds up on the paint
+      fctx.clearRect(0, 0, W, H);
+      sparkles = sparkles.filter(function (s) { return now - s.born < 700; });
+      sparkles.forEach(function (s) {
+        var life = (now - s.born) / 700;
+        fctx.globalAlpha = Math.sin(Math.PI * life);
+        glint(s.x, s.y, s.size);
+      });
+      fctx.globalAlpha = 1;
+
       if (buffing) {
         if (prev) {
           var dist = Math.hypot(p[0] - prev[0], p[1] - prev[1]);
@@ -209,11 +199,10 @@
           }
         } else erase(p[0], p[1]);
         prev = p;
-        shine(p[0], p[1]);
         trail.push(p);
-        if (trail.length > 14 && Math.random() < 0.18) {
+        if (trail.length > 14 && Math.random() < 0.12) {
           var q = trail[trail.length - 10 - Math.floor(Math.random() * 4)];
-          glint(q[0] + (Math.random() - .5) * R, q[1] + (Math.random() - .5) * R, R * (0.12 + Math.random() * 0.14));
+          sparkles.push({ x: q[0] + (Math.random() - .5) * R, y: q[1] + (Math.random() - .5) * R, size: R * (0.12 + Math.random() * 0.14), born: now });
         }
       }
 
